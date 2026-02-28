@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Docker
+.dockerignore
+
+# OS specific
+.DS_Store

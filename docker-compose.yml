@@ -1,0 +1,22 @@
+version: '3.8'
+services:
+  supervisor:
+    build: .
+    command: ros2 run guarded_control supervisor
+    environment:
+      - ROS_DOMAIN_ID=0
+      - PYTHONUNBUFFERED=1
+
+  vla_brain:
+    build: .
+    command: ros2 run guarded_control mock_vla
+    environment:
+      - ROS_DOMAIN_ID=0
+      - PYTHONUNBUFFERED=1
+
+  rl_policy:
+    build: .
+    command: ros2 run guarded_control rl_policy
+    environment:
+      - ROS_DOMAIN_ID=0
+      - PYTHONUNBUFFERED=1

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://schema.microsoft.com/xml/ns/packagemap/"?>
+<package format="3">
+  <name>guarded_control</name>
+  <version>0.0.1</version>
+  <description>Guarded Control Hierarchy for VLA Challenge</description>
+  <maintainer email="user@todo.todo">user</maintainer>
+  <license>Apache License 2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
